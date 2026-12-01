@@ -7,3 +7,4 @@ https://chatgpt.com/share/6afd0ed3-9e00-83ee-ae82-69861872cb1d
 https://chatgpt.com/share/6afe5e19-b9f4-83ee-a16b-f3a69bee8724
 https://chatgpt.com/share/6afe5f23-1fb8-83e8-b87b-522fbfcb0f1e
 probability---https://chatgpt.com/share/6b0c419e-8db0-83ee-a756-455c5f8ccfad
+SNR----https://chatgpt.com/share/6b0f053c-efc4-83ec-bde8-d2062d7b8c12
